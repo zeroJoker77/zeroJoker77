@@ -1,4 +1,4 @@
-# zeroJoker77<div align="center">
+<div align="center">
 
 # Habib Rahimipour
 
@@ -16,59 +16,52 @@ Offensive security professional with hands-on experience across penetration test
 
 I plan, execute, and lead offensive security assessments across web applications, APIs, networks, Active Directory environments, and mobile platforms. My work spans hands-on testing and exploitation, Red Team operations mapped to MITRE ATT&CK, vulnerability management programs, and translating technical findings into risk language for leadership. I also work closely with blue teams and SOC/CERT functions to close the loop between offense and defense.
 
-More recently, I've extended this into **LLM/AI application security** — testing for prompt injection, jailbreaks, and RAG-related data exposure.
+I have extended this work into **LLM/AI application security**: testing for prompt injection, jailbreaks, RAG data exposure, and excessive agency.
 
 ## Core Expertise
 
-**Offensive Security**
-Penetration Testing · Red Team Operations · Vulnerability Assessment · Attack Surface Analysis · Exploitation Validation
-
-**Web & Application Security**
-OWASP Top 10 · API Security · AuthN/AuthZ Testing · Business Logic Vulnerabilities
-
-**Network & Infrastructure**
-Internal/External Network Penetration Testing · Windows & Linux Security · Active Directory Security · Network Segmentation Assessment
-
-**Red Team & Adversary Simulation**
-MITRE ATT&CK · Initial Access · Privilege Escalation · Lateral Movement · Persistence · Credential Access · Defense Evasion
-
-**Security Management**
-Vulnerability Management · Risk-Based Prioritization · Security Reporting · Team Leadership · Remediation Tracking
-
-**AI / LLM Security**
-LLM Application Security Testing · Prompt Injection & Jailbreak Assessment · RAG Security · OWASP GenAI Top 10
-
-## Technical Arsenal
-
-| Category | Tools / Technologies |
+| Area | Focus |
 |---|---|
-| Penetration Testing | Burp Suite, Nmap, Metasploit, Nuclei |
-| Network Security | Wireshark, Impacket |
-| Active Directory | BloodHound |
-| AI / LLM Security | Promptfoo, Garak, Microsoft PyRIT |
-| Programming & Scripting | Python, Bash, PowerShell |
-| Operating Systems | Linux, Windows |
-| Frameworks & Standards | MITRE ATT&CK, OWASP (Top 10, WSTG, MSTG, GenAI), PTES, CIS Controls |
+| Offensive Security | Penetration testing, Red Team operations, vulnerability assessment, attack surface analysis |
+| Web and API | OWASP Top 10, API security, authentication and authorization, business logic |
+| Network and Infrastructure | Internal and external testing, Windows and Linux, Active Directory, segmentation |
+| Adversary Simulation | Initial access, privilege escalation, lateral movement, persistence, credential access, defense evasion |
+| Security Management | Vulnerability management, risk-based prioritization, reporting, team leadership, remediation tracking |
+| AI / LLM Security | Prompt injection and jailbreak assessment, RAG and agent security |
 
 ## Featured Projects
 
-### 🔍 [Recon Toolkit](https://github.com/zeroJoker77/recon-toolkit)
-Python-based reconnaissance automation covering subdomain enumeration, port scanning, and web technology fingerprinting in a single pipeline, built to speed up the discovery phase of penetration tests.
+### 🔍 [AegisWeft](https://github.com/zeroJoker77/AegisWeft)
+A modular Python reconnaissance framework: subdomain and DNS enumeration, web probing, technology fingerprinting, same-origin crawling, JavaScript endpoint extraction, TLS and header analysis, with SQLite history and JSON, CSV and HTML reports.
 
-### 🗺️ [AD Attack Path Mapper](https://github.com/zeroJoker77/ad-attack-path-mapper)
-Tooling and methodology notes for mapping attack paths in Active Directory environments — identifying privilege-escalation chains and misconfigurations in authorized lab/test environments.
+### ✅ [Penetration Testing Checklists](https://github.com/zeroJoker77/Penetration-Testing)
+Web, API, mobile, network/AD and LLM security testing checklists with a report template.
 
-### ✅ [OWASP Web Testing Checklist](https://github.com/zeroJoker77/owasp-web-testing-checklist)
-A structured, OWASP-aligned checklist used to drive consistent, repeatable web application penetration tests from recon through reporting.
+### 🗺️ [AD Attack Path Mapping](https://github.com/zeroJoker77/ad-attack-path-mapper)
+Scope and methodology notes for identifying privilege-escalation paths in Active Directory during authorized assessments.
 
-### 🛰️ [Red Team C2 — Capabilities Overview](https://github.com/zeroJoker77/c2-capabilities)
-A high-level overview of a custom Command & Control framework built for authorized Red Team engagements. Source is kept private; this repository documents capabilities and design goals only.
+### 🛰️ [Red Team C2: Capabilities Overview](https://github.com/zeroJoker77/c2-capabilities)
+High-level overview of a custom Command and Control framework built for authorized Red Team engagements. Source is private.
 
-## Methodologies & Frameworks
+## Tools and Technologies
 
-Testing and reporting are structured around **PTES**, **OWASP WSTG/MSTG**, and **MITRE ATT&CK**, with findings prioritized using risk-based criteria aligned to **CVSS** and tracked through a full vulnerability management lifecycle.
+| Category | Tools |
+|---|---|
+| Penetration Testing | Burp Suite, Nmap, Metasploit, Nuclei |
+| Network and Active Directory | Wireshark, Impacket, BloodHound |
+| AI / LLM Security | Promptfoo, Garak, Microsoft PyRIT |
+| Scripting | Python, Bash, PowerShell |
+| Operating Systems | Linux, Windows |
+
+## Methodologies and Standards
+
+**PTES** · **OWASP WSTG** · **OWASP MASVS / MASTG** · **OWASP API Security Top 10** · **OWASP Top 10 for LLM and Agentic Applications** · **MITRE ATT&CK and ATLAS** · **CVSS** · **CIS Controls**
 
 ## Contact
 
 - LinkedIn: [linkedin.com/in/habib-rahimipour](https://linkedin.com/in/habib-rahimipour)
 - Open to offensive security roles internationally.
+
+---
+
+*All projects and materials here are for authorized security testing only.*
