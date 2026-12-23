@@ -20,42 +20,40 @@ I have extended this work into **LLM/AI application security**: testing for prom
 
 ## Core Expertise
 
-| Area | Focus |
-|---|---|
-| Offensive Security | Penetration testing, Red Team operations, vulnerability assessment, attack surface analysis |
-| Web and API | OWASP Top 10, API security, authentication and authorization, business logic |
-| Network and Infrastructure | Internal and external testing, Windows and Linux, Active Directory, segmentation |
-| Adversary Simulation | Initial access, privilege escalation, lateral movement, persistence, credential access, defense evasion |
-| Security Management | Vulnerability management, risk-based prioritization, reporting, team leadership, remediation tracking |
-| AI / LLM Security | Prompt injection and jailbreak assessment, RAG and agent security |
+| Area | Focus | Standards |
+|---|---|---|
+| Offensive Security | Penetration testing, Red Team operations, vulnerability assessment, attack surface analysis | PTES |
+| Web & API Security | OWASP Top 10, API security, authentication/authorization, business logic | OWASP WSTG, OWASP API Security Top 10 |
+| Network & Active Directory | Internal/external testing, Windows/Linux, AD attack paths, segmentation | MITRE ATT&CK |
+| Mobile Security | Android session-lifecycle and residual-data assessment | OWASP MASVS / MASTG |
+| Adversary Simulation | Initial access, privilege escalation, lateral movement, persistence, credential access, defense evasion | MITRE ATT&CK |
+| Security Management | Vulnerability management, risk-based prioritization, reporting, team leadership | CVSS, CIS Controls |
+| AI / LLM Security | Prompt injection & jailbreak assessment, RAG and agent security | OWASP Top 10 for LLM & Agentic Apps, MITRE ATLAS |
+
+**Tools:** Burp Suite · Nmap · Metasploit · Nuclei · Wireshark · Impacket · BloodHound · Promptfoo · Garak · Microsoft PyRIT · Python · Bash · PowerShell · C · Linux · Windows
 
 ## Featured Projects
+
+### 🗺️ [ADPathMapper](https://github.com/zeroJoker77/ADPathMapper)
+Local, read-only Active Directory graph visualizer: imports BloodHound/SharpHound exports, builds the relationship graph with NetworkX, and highlights attack paths in an interactive Cytoscape.js UI. FastAPI backend with DNS-rebinding/CSRF protections, 44 passing tests.
 
 ### 🔍 [AegisWeft](https://github.com/zeroJoker77/AegisWeft)
 A modular Python reconnaissance framework: subdomain and DNS enumeration, web probing, technology fingerprinting, same-origin crawling, JavaScript endpoint extraction, TLS and header analysis, with SQLite history and JSON, CSV and HTML reports.
 
-### ✅ [Penetration Testing Checklists](https://github.com/zeroJoker77/Penetration-Testing)
-Web, API, mobile, network/AD and LLM security testing checklists with a report template.
+### 📱 [SessionBoundary](https://github.com/zeroJoker77/SessionBoundary)
+Android session-lifecycle and residual-data assessment toolkit: evidence capture/comparison around logout and timeout events, cross-account indicator checks, and optional server-side revocation checks, aligned with OWASP MASWE-0024.
 
-### 🗺️ [AD Attack Path Mapping](https://github.com/zeroJoker77/ad-attack-path-mapper)
-Scope and methodology notes for identifying privilege-escalation paths in Active Directory during authorized assessments.
+### ⚡ [flashscan](https://github.com/zeroJoker77/flashscan)
+A fast, multithreaded TCP port scanner written in C, with TCP Connect and raw-socket SYN scanning and basic service identification.
+
+### 🌐 [subscan](https://github.com/zeroJoker77/subscan)
+A pure-Python, dependency-free subdomain scanner using multithreaded DNS brute-forcing against a wordlist.
+
+### ✅ [Penetration Testing Checklists](https://github.com/zeroJoker77/Penetration-Testing)
+Web, API, mobile, network/AD and LLM security testing checklists with a report template, aligned with OWASP, PTES and NIST standards.
 
 ### 🛰️ [Red Team C2: Capabilities Overview](https://github.com/zeroJoker77/c2-capabilities)
 High-level overview of a custom Command and Control framework built for authorized Red Team engagements. Source is private.
-
-## Tools and Technologies
-
-| Category | Tools |
-|---|---|
-| Penetration Testing | Burp Suite, Nmap, Metasploit, Nuclei |
-| Network and Active Directory | Wireshark, Impacket, BloodHound |
-| AI / LLM Security | Promptfoo, Garak, Microsoft PyRIT |
-| Scripting | Python, Bash, PowerShell |
-| Operating Systems | Linux, Windows |
-
-## Methodologies and Standards
-
-**PTES** · **OWASP WSTG** · **OWASP MASVS / MASTG** · **OWASP API Security Top 10** · **OWASP Top 10 for LLM and Agentic Applications** · **MITRE ATT&CK and ATLAS** · **CVSS** · **CIS Controls**
 
 ## Contact
 
